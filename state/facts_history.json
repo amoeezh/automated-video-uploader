@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "TechSpeedScale_Reel_2026_11_25",
     "GlobalEconomy_GDPShare_1960_2026",
     "NavalPowerShareRace",
     "HumanBodyQuickFacts",
@@ -99,6 +98,7 @@
     "GlobalWebUsers_Race_1995_2026",
     "DomesticForces_EverydayPhysics_2026",
     "MerchantArmadas_TonnageShare_1700_2026",
-    "GlobalHarvest_FeedingThePlanet_2026"
+    "GlobalHarvest_FeedingThePlanet_2026",
+    "EverydayKitchen_HiddenPhysics_2026"
   ]
 }
