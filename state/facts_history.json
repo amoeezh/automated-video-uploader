@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "RuleTheWaves_NavalTonnage_1700_2026",
     "CityPopRace_1500_2020",
     "GeoQuickFacts_2026",
     "CosmicQuickFacts_2026_12_11",
@@ -99,6 +98,7 @@
     "AstrophysicalThresholds_CosmicScale_2026",
     "GeographyQuickFacts_2026",
     "MacroShifts_WorldEconomyShare_1960_2026",
-    "TallestBuildings_Race_1900_2026"
+    "TallestBuildings_Race_1900_2026",
+    "OceanDepthAndNatureFacts"
   ]
 }
