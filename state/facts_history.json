@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "CityPopRace_1500_2020",
     "GeoQuickFacts_2026",
     "CosmicQuickFacts_2026_12_11",
     "HyperNet_DigitalScale_2026",
@@ -99,6 +98,7 @@
     "GeographyQuickFacts_2026",
     "MacroShifts_WorldEconomyShare_1960_2026",
     "TallestBuildings_Race_1900_2026",
-    "OceanDepthAndNatureFacts"
+    "OceanDepthAndNatureFacts",
+    "AbyssalExtremes_OceanicMetrics_2026"
   ]
 }
