@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "SomaticMetrics_HumanRecords_2026",
     "UrbanTitans_MetropolisRace_1500_2026",
     "MetropolisEpochs_UrbanScale_1500_2026",
     "CultivatedEarth_FoodScale_2026",
@@ -99,6 +98,7 @@
     "GlobalGDPShare_Superpowers_1960_2026",
     "FaunaThresholds_AnimalBiomechanics_2026",
     "GeographicAnomalies_PlanetaryExtremes_2026",
-    "CityPopShare_Race_1500_2020"
+    "CityPopShare_Race_1500_2020",
+    "Tallest_Buildings_Race_1900_2026_v2"
   ]
 }
