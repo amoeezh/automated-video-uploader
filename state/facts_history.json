@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "LangShare_Race_1950_2025",
     "SolarAndCosmicExtremes_2026",
     "OceanicSovereignty_NavalDominance_1700_2026",
     "OceanicDepths_NaturalExtremes_2026",
@@ -99,6 +98,7 @@
     "GlobalWebShift_InternetUsersShare_1995_2026",
     "GlobalHarvest_AgriExtremes_2027",
     "TitanEconomies_WorldGDPShare_1960_2026",
-    "InfraPulse_InternetScaleMetrics_2027"
+    "InfraPulse_InternetScaleMetrics_2027",
+    "DigitalFrontier_BandwidthAndScale_2027"
   ]
 }
