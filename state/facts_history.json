@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "TerritorialDominance_SuperpowerScale_1500_2026",
     "MacroShifts_GlobalOutput_1960_2026",
     "StellarExtremes_CosmicMetrics_2026",
     "LangShare_Race_1950_2025",
@@ -99,6 +98,7 @@
     "TerritorialThresholds_GeographicExtremes_2026",
     "CosmicAnomalies_StellarMetrics_2026",
     "AnimalKingdom_BiologicalExtremes_2026",
-    "GlobalWebShift_InternetUsersShare_1995_2026"
+    "GlobalWebShift_InternetUsersShare_1995_2026",
+    "GlobalHarvest_AgriExtremes_2027"
   ]
 }
