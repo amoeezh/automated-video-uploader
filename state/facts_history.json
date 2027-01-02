@@ -1,6 +1,5 @@
 {
   "used_titles": [
-    "GlobalEconomicTides_GDPShare_1960_2026",
     "AbyssalFrontiers_AquaticRecords_2026",
     "AnatomicalLimits_BiologicalRecords_2026",
     "DigitalVelocity_WebScale_2026",
@@ -99,6 +98,7 @@
     "DigitalFrontier_BandwidthAndScale_2027",
     "DataVeins_GlobalNetDynamics_2027",
     "DemographicTides_WorldPopulationShare_1800_2027",
-    "EmpireFootprint_TerritorialShare_1500_2027"
+    "EmpireFootprint_TerritorialShare_1500_2027",
+    "SiliconSpur_ComputingScale_2027"
   ]
 }
